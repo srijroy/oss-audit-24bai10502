@@ -1,0 +1,17 @@
+OPEN SOURCE MANIFESTO
+Written by: srijan_24bai10502 on 30 March 2026
+================================
+
+Every day I use Git, a tool that someone built and decided to
+share for free. I never met them, but I benefit from that decision.
+
+To me freedom means sharing. That is why open source is important.
+It is not just about free software - it is about trusting that
+sharing knowledge makes things better for everyone.
+
+Someday I want to build a student project platform and release it as open source.
+The people who built Git did not keep it to themselves.
+I want to do the same.
+
+                        - srijan_24bai10502, 30 March 2026
+================================
